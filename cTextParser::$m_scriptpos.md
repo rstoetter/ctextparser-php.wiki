@@ -1,6 +1,6 @@
 Property $m_scriptpos
 ===============
- protected   protected integer $m_scriptpos = -1
+    protected integer $m_scriptpos = -1
 
 * Namespace : rstoetter\cTextParser
 * Class name: [cTextParser](rstoetter-cTextParser-cTextParser)

@@ -13,7 +13,7 @@ same as FollowBegrenzer( )
 Example:
 
 
-if ( $this-&gt;IsWhitespace( $chr ) == &#039;&quot;&#039; ) $this-&gt;FollowDelimiter( $chr );
+if ( $this-&gt;IsWhitespace( $chr ) ) $this-&gt;FollowDelimiter( $chr );
 
 
 

@@ -4,7 +4,7 @@ Method FollowDelimiter( )
  protected   mixed rstoetter\cTextParser\cTextParser::FollowDelimiter($delimiter)
 ```
 * Namespace : rstoetter\cTextParser
-* Class name: [cTextParser](rstoetter\cTextParser-cTextParser)
+* Class name: [cTextParser](rstoetter-cTextParser-cTextParser)
 * This method is defined by [rstoetter\cTextParser\cTextParser](rstoetter-cTextParser-cTextParser)
 
 Discard all characters up to the character $begrenzer

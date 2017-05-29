@@ -1,4 +1,4 @@
-rstoetter\cTextParser\\cTextParser
+rstoetter\cTextParser\cTextParser
 -------
 
 
@@ -20,6 +20,9 @@ kept protected
 ## properties of class cTextParser
 ----------
 
+
+
+-   [[cTextParser::$m_debug]]
 
 
 -   [[cTextParser::$m_nextline]]

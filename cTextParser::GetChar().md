@@ -4,7 +4,7 @@ Method GetChar( )
  protected   string|null rstoetter\cTextParser\cTextParser::GetChar()
 ```
 * Namespace : rstoetter\cTextParser
-* Class name: [cTextParser](rstoetter\cTextParser-cTextParser)
+* Class name: [cTextParser](rstoetter-cTextParser-cTextParser)
 * This method is defined by [rstoetter\cTextParser\cTextParser](rstoetter-cTextParser-cTextParser)
 
 Returns the next character of the internal text buffer or null.

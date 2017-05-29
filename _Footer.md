@@ -1,0 +1,1 @@
+This wiki page is part of the documentation of the PHP class library [cTextParser-php](https://github.com/rstoetter/cTextParser-php)

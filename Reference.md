@@ -7,14 +7,13 @@
 ## overview
 
 - The library consists of
-  - The class **[cTextParser](libdatephp-cDate)** as base class for text oriented parsers
+  - The class **[cTextParser](rstoetter-cTextParser-cTextParser)** as base class for text oriented parsers
 
 _____
 
 ## The API documentation
 
-- If you want to use the classes in your projects, then use the user reference: [[ApiIndex]]
-- If you want to help to maintain the classes in your projects, then use the developer reference: [[DevApiIndex]]
+- If you want to use the classes in your projects, then use the reference: [[ApiIndex]]
 
 _____
 

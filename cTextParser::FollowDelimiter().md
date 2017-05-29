@@ -1,11 +1,11 @@
 Method FollowDelimiter( )
 -----
 ```
- protected   mixed cTextParser::FollowDelimiter($delimiter)
+ protected   mixed rstoetter\cTextParser\cTextParser::FollowDelimiter($delimiter)
 ```
-* Namespace : 
-* Class name: [cTextParser](-cTextParser)
-* This method is defined by [cTextParser](cTextParser)
+* Namespace : rstoetter\cTextParser
+* Class name: [cTextParser](rstoetter\cTextParser-cTextParser)
+* This method is defined by [rstoetter\cTextParser\cTextParser](rstoetter-cTextParser-cTextParser)
 
 Discard all characters up to the character $begrenzer
 same as FollowBegrenzer( )

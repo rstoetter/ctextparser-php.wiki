@@ -1,11 +1,11 @@
 Method __construct( )
 -----
 ```
- protected   \cTextParser cTextParser::__construct(string $fname, boolean $debug)
+ protected   \rstoetter\cTextParser\cTextParser rstoetter\cTextParser\cTextParser::__construct(string $fname, boolean $debug)
 ```
-* Namespace : 
-* Class name: [cTextParser](-cTextParser)
-* This method is defined by [cTextParser](cTextParser)
+* Namespace : rstoetter\cTextParser
+* Class name: [cTextParser](rstoetter\cTextParser-cTextParser)
+* This method is defined by [rstoetter\cTextParser\cTextParser](rstoetter-cTextParser-cTextParser)
 
 The constructor of cTextParser
 
@@ -32,7 +32,7 @@ $parser = new cParser( &#039;/tmp/tst.txt&#039;, false );
 
 
 #### Returns
-    \cTextParser a new instance of cTextParser
+    \rstoetter\cTextParser\cTextParser a new instance of cTextParser
 
 
 

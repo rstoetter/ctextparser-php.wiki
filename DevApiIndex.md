@@ -1,5 +1,7 @@
 API Index
 =========
 
-* [cTextParser](cTextParser)
+* rstoetter
+    * rstoetter\cTextParser
+        * [cTextParser](rstoetter-cTextParser-cTextParser)
 

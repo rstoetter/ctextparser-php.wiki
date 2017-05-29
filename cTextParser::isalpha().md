@@ -1,11 +1,11 @@
 Method isalpha( )
 -----
 ```
- protected   boolean cTextParser::isalpha($chr)
+ protected   boolean rstoetter\cTextParser\cTextParser::isalpha($chr)
 ```
-* Namespace : 
-* Class name: [cTextParser](-cTextParser)
-* This method is defined by [cTextParser](cTextParser)
+* Namespace : rstoetter\cTextParser
+* Class name: [cTextParser](rstoetter\cTextParser-cTextParser)
+* This method is defined by [rstoetter\cTextParser\cTextParser](rstoetter-cTextParser-cTextParser)
 
 Returns true, if the character $chr is alphabetic
 

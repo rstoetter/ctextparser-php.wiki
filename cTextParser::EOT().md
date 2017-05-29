@@ -1,11 +1,11 @@
 Method EOT( )
 -----
 ```
- protected   boolean cTextParser::EOT()
+ protected   boolean rstoetter\cTextParser\cTextParser::EOT()
 ```
-* Namespace : 
-* Class name: [cTextParser](-cTextParser)
-* This method is defined by [cTextParser](cTextParser)
+* Namespace : rstoetter\cTextParser
+* Class name: [cTextParser](rstoetter\cTextParser-cTextParser)
+* This method is defined by [rstoetter\cTextParser\cTextParser](rstoetter-cTextParser-cTextParser)
 
 EOT aka &quot;End of text&quot; Test, whether the end of the internal text buffer has been reached
 

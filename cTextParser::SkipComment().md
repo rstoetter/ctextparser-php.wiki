@@ -1,11 +1,11 @@
 Method SkipComment( )
 -----
 ```
- protected   mixed cTextParser::SkipComment()
+ protected   mixed rstoetter\cTextParser\cTextParser::SkipComment()
 ```
-* Namespace : 
-* Class name: [cTextParser](-cTextParser)
-* This method is defined by [cTextParser](cTextParser)
+* Namespace : rstoetter\cTextParser
+* Class name: [cTextParser](rstoetter\cTextParser-cTextParser)
+* This method is defined by [rstoetter\cTextParser\cTextParser](rstoetter-cTextParser-cTextParser)
 
 Discards the following comment which is embraced by &#039;/&#039; . &#039;*&#039; and &#039;*&#039; . &#039;/&#039;
 

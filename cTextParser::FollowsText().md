@@ -1,11 +1,11 @@
 Method FollowsText( )
 -----
 ```
- protected   boolean cTextParser::FollowsText(string $txt, boolean $ignorecase)
+ protected   boolean rstoetter\cTextParser\cTextParser::FollowsText(string $txt, boolean $ignorecase)
 ```
-* Namespace : 
-* Class name: [cTextParser](-cTextParser)
-* This method is defined by [cTextParser](cTextParser)
+* Namespace : rstoetter\cTextParser
+* Class name: [cTextParser](rstoetter\cTextParser-cTextParser)
+* This method is defined by [rstoetter\cTextParser\cTextParser](rstoetter-cTextParser-cTextParser)
 
 Tests, whether the text $txt is found in the text buffer from the actual position on.
 

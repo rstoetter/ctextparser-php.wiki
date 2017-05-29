@@ -1,11 +1,11 @@
 Method SkipWhitespaces( )
 -----
 ```
- protected   boolean cTextParser::SkipWhitespaces()
+ protected   boolean rstoetter\cTextParser\cTextParser::SkipWhitespaces()
 ```
-* Namespace : 
-* Class name: [cTextParser](-cTextParser)
-* This method is defined by [cTextParser](cTextParser)
+* Namespace : rstoetter\cTextParser
+* Class name: [cTextParser](rstoetter\cTextParser-cTextParser)
+* This method is defined by [rstoetter\cTextParser\cTextParser](rstoetter-cTextParser-cTextParser)
 
 Discards all whitespaces following to the pointer to the internal text buffer on the start
 

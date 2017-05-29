@@ -2,8 +2,8 @@ Property $m_scriptfilename
 ===============
  protected   protected string $m_scriptfilename = ''
 
-* Namespace : 
-* Class name: [cTextParser](-cTextParser)
+* Namespace : rstoetter\cTextParser
+* Class name: [cTextParser](rstoetter\cTextParser-cTextParser)
 
 The path of the text file
 

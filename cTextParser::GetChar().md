@@ -1,11 +1,11 @@
 Method GetChar( )
 -----
 ```
- protected   string|null cTextParser::GetChar()
+ protected   string|null rstoetter\cTextParser\cTextParser::GetChar()
 ```
-* Namespace : 
-* Class name: [cTextParser](-cTextParser)
-* This method is defined by [cTextParser](cTextParser)
+* Namespace : rstoetter\cTextParser
+* Class name: [cTextParser](rstoetter\cTextParser-cTextParser)
+* This method is defined by [rstoetter\cTextParser\cTextParser](rstoetter-cTextParser-cTextParser)
 
 Returns the next character of the internal text buffer or null.
 

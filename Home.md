@@ -1,10 +1,8 @@
-Welcome to the cTextParser-php wiki!
+Welcome to the cTextParser wiki!
 
 ## Documentation:
 
 [[English documentation]]
-
-[[Deutsche Dokumentation]]
 
 ## History
 

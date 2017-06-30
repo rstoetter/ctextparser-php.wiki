@@ -1,8 +1,8 @@
-# Reference of the library cTextParser-php
+# Reference of the library cTextParser
 
 ## namespace
 
-- The namespace of the class cTextParser is **\\rstoetter\\cTextParser**.
+- The namespace of the class cTextParser is **rstoetter\\cTextParser**.
 
 ## overview
 

@@ -7,7 +7,7 @@ Method IsWhitespace( )
 * Class name: [cTextParser](rstoetter-cTextParser-cTextParser)
 * This method is defined by [rstoetter\cTextParser\cTextParser](rstoetter-cTextParser-cTextParser)
 
-Returns true, if the character $chr is a whitespace charecter ( \n \r &#039; &#039; \t )
+Returns true, if the character $chr is a whitespace character ( \n \r &#039; &#039; \t )
 
 Example:
 

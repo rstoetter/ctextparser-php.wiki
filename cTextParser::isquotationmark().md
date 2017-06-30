@@ -1,7 +1,7 @@
 Method isquotationmark( )
 -----
 ```
- protected   boolean rstoetter\cTextParser\cTextParser::isquotationmark($chr)
+ protected   boolean rstoetter\cTextParser\cTextParser::isquotationmark(string $chr)
 ```
 * Namespace : rstoetter\cTextParser
 * Class name: [cTextParser](rstoetter-cTextParser-cTextParser)
@@ -14,7 +14,7 @@ Returns true, if the character $chr is a quotation mark (&#039;&quot;`)
 
 
 #### Arguments
-* $chr **mixed**
+* $chr **string** - &lt;p&gt;the character to test&lt;/p&gt;
 
 
 #### Returns

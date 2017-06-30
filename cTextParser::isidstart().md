@@ -1,7 +1,7 @@
 Method isidstart( )
 -----
 ```
- protected   boolean rstoetter\cTextParser\cTextParser::isidstart($chr)
+ protected   boolean rstoetter\cTextParser\cTextParser::isidstart(string $chr)
 ```
 * Namespace : rstoetter\cTextParser
 * Class name: [cTextParser](rstoetter-cTextParser-cTextParser)
@@ -14,7 +14,7 @@ Returns true, if the character $chr is valid for the first character of an ident
 
 
 #### Arguments
-* $chr **mixed**
+* $chr **string** - &lt;p&gt;the character to test&lt;/p&gt;
 
 
 #### Returns

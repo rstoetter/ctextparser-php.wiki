@@ -1,7 +1,7 @@
 Method FollowBegrenzer( )
 -----
 ```
- protected   mixed rstoetter\cTextParser\cTextParser::FollowBegrenzer($begrenzer)
+ protected   mixed rstoetter\cTextParser\cTextParser::FollowBegrenzer(string $begrenzer)
 ```
 * Namespace : rstoetter\cTextParser
 * Class name: [cTextParser](rstoetter-cTextParser-cTextParser)
@@ -9,15 +9,14 @@ Method FollowBegrenzer( )
 
 Discard all characters up to the character $begrenzer
 
-Example:
-
-
-if ( $this-&gt;IsWhitespace( $chr )  ) $this-&gt;FollowBegrenzer( $chr );
+The characters discarded are stored in $m_nextline
 
 
 
 #### Arguments
-* $begrenzer **mixed**
+* $begrenzer **string** - &lt;p&gt;the delimiter up to which the script should be scanned&lt;/p&gt;
+&lt;p&gt;Example:&lt;/p&gt;
+&lt;p&gt;if ( $this-&gt;IsWhitespace( $chr )  ) $this-&gt;FollowBegrenzer( $chr );&lt;/p&gt;
 
 
 

@@ -1,7 +1,7 @@
 Method isidnext( )
 -----
 ```
- protected   boolean rstoetter\cTextParser\cTextParser::isidnext($chr)
+ protected   boolean rstoetter\cTextParser\cTextParser::isidnext(string $chr)
 ```
 * Namespace : rstoetter\cTextParser
 * Class name: [cTextParser](rstoetter-cTextParser-cTextParser)
@@ -14,7 +14,7 @@ Returns true, if the character $chr is valid for the second and later character 
 
 
 #### Arguments
-* $chr **mixed**
+* $chr **string** - &lt;p&gt;the character to test&lt;/p&gt;
 
 
 #### Returns

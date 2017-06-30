@@ -1,7 +1,7 @@
 Method isalnum( )
 -----
 ```
- protected   boolean rstoetter\cTextParser\cTextParser::isalnum($chr)
+ protected   boolean rstoetter\cTextParser\cTextParser::isalnum(string $chr)
 ```
 * Namespace : rstoetter\cTextParser
 * Class name: [cTextParser](rstoetter-cTextParser-cTextParser)
@@ -14,7 +14,7 @@ Returns true, if the character $chr is alphabetic or a digit
 
 
 #### Arguments
-* $chr **mixed**
+* $chr **string** - &lt;p&gt;the character to test&lt;/p&gt;
 
 
 #### Returns
